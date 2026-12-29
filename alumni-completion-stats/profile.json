@@ -1,0 +1,19 @@
+{
+  "host": "127.0.0.1",
+  "port": 3306,
+  "database": "whut_alumni_miniprogram",
+  "user": "readonly_user",
+  "start_exclusive": "2026-12-01 00:00:00",
+  "test_alumni_ids": [
+    2306,
+    2307,
+    2308,
+    2309
+  ],
+  "excluded_usernames": [
+    "heyudi",
+    "hushan",
+    "zhaodongdong"
+  ],
+  "duplicate_window_seconds": 60
+}

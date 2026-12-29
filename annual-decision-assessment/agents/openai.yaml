@@ -1,0 +1,4 @@
+interface:
+  display_name: "学校决策落实年度考核"
+  short_description: "按年度口径筛选会议与周报、归集单位、计算分值并追溯补充确认和调整原因"
+  default_prompt: "使用 $annual-decision-assessment 处理本年度学校决策落实考核，先核对年度口径和单位调整，再按要求筛选或计分。"
